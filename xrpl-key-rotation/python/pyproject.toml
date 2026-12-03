@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xrpl-key-rotation"
+version = "1.0.0"
+description = "Retire an XRP Ledger wallet's signing key right after it signs, with keys derived from the wallet's own seed or recovery phrase."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["xrpl-py>=4.0"]
+keywords = ["xrpl", "xrp-ledger", "regular-key", "key-rotation", "post-quantum", "wallet"]
+
+[tool.setuptools]
+packages = ["xrpl_key_rotation"]

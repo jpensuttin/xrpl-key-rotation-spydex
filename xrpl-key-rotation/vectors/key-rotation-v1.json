@@ -1,0 +1,203 @@
+{
+  "about": "xrpl-key-rotation v1 test vectors: the rotation keys of fixed THROWAWAY wallets. Never send funds to any of these addresses. For each wallet: its secret, the account it opens, the root (rootHex), and for each index the 16 bytes of entropy, the key's address (what the account's RegularKey holds) and its public key. Written by js/scripts/make-vectors.js.",
+  "domain": "xrpl-key-rotation-v1\u0000",
+  "wallets": [
+    {
+      "name": "ed25519 family seed",
+      "kind": "seed",
+      "secret": "sEd7m1HJD33UHiiBbxVJ6xpk6Up3CXE",
+      "account": "rwP9SsfgHN1buT4kefsfxYp4kATzExi4v2",
+      "rootHex": "B1B1B1B1B1B1B1B1B1B1B1B1B1B1B1B1",
+      "keys": [
+        {
+          "index": 1,
+          "entropyHex": "D065F3C79E1139FF724BCB3F7D8CA9EB",
+          "address": "rpz2KFC4hKcDfNgcbbMWMd3rvDuVbfH3Vq",
+          "publicKey": "032EAB961372BE1EC45C22F19A743D898E2A4E7326C74618583BE37F26326323EE"
+        },
+        {
+          "index": 2,
+          "entropyHex": "FDCD24B8A80E9BFB7E0E9DF055DD4AAA",
+          "address": "rPpKNCuAxUKEjtNJFQBZpC1tWeXMkJLC8Q",
+          "publicKey": "021BF2C26F3F812D7B084FC3D0460BCA84A952EED8C60826D6F071229D1EB9290B"
+        },
+        {
+          "index": 3,
+          "entropyHex": "8766ADA0A8574BCB697B1CA723B84431",
+          "address": "rLYemRXQEwTZ7UeASytaaADpFTomtj7LzF",
+          "publicKey": "021C946D39A295F8E6DFBAED2A914F85EFB5E7BCCB1DB2D1E7B992B7AB6855533D"
+        },
+        {
+          "index": 1000,
+          "entropyHex": "C79716513699EAC4E18FB443F8AD5310",
+          "address": "rUawD2jk2vMvo1KoNm6nAsF8xvmMRS6uyU",
+          "publicKey": "037338FE092EC80BE06B9D933A9113B982A1CE3C505D0C3545417615E743E1B3F1"
+        },
+        {
+          "index": 49999,
+          "entropyHex": "7777BC3FF74F869BB43D3FE9E8E1A40B",
+          "address": "rD7a9NJx6QJHrHX4B1EHeGLsoFuvQXFGsB",
+          "publicKey": "03E349F5650310272644C0858B901E617CD444E5B004A192D83786E47D4D9C1900"
+        }
+      ]
+    },
+    {
+      "name": "secp256k1 family seed",
+      "kind": "seed",
+      "secret": "snUWPBCuA7WTUuW7aZKhbX7nDX7Qd",
+      "account": "rnW74W536okgqpigLjjhGyBaortCmzoKdE",
+      "rootHex": "B3B3B3B3B3B3B3B3B3B3B3B3B3B3B3B3",
+      "keys": [
+        {
+          "index": 1,
+          "entropyHex": "50132588B7A0C93529A0FA276C4F73EE",
+          "address": "r3YdWYYDoGMXs9xRbYPW7aTgPdNafqAbMm",
+          "publicKey": "0296E85ACD87EC5778960A4EFC4FC8BE4DF201BC3190C6E9FB9BD22F9B1494C147"
+        },
+        {
+          "index": 2,
+          "entropyHex": "E6F7CA61EAAAAC2D77C31A179C3D7E1D",
+          "address": "r95EMYFoPigdvWJDkuhzxNt3fRUNoQu6xy",
+          "publicKey": "038084F8EA408E9AF10445DAE056C3506D338FA24740D61DE0BF2A7CC8BA185AD3"
+        },
+        {
+          "index": 3,
+          "entropyHex": "E888FC8CFAC38243678B6C5B63C4B7AD",
+          "address": "rHeLJXFN78dyRq9dy5d5DUZny1JtyWcrNP",
+          "publicKey": "0395EEFF8D647462CC81525F10DCDC60CB5690F8C76C383DD2CFF1A4D0344BFA05"
+        },
+        {
+          "index": 1000,
+          "entropyHex": "81D084465560AEBCE4297148F80655A9",
+          "address": "rBPb9tL3XThsHGGL5Mncfht2HDe3fqvuix",
+          "publicKey": "0213EA602EE088CE3BF632F49C61B80132D1FD58DE392BA1E92FC42BE4500F1103"
+        },
+        {
+          "index": 49999,
+          "entropyHex": "6A6C941F2A5B50E7928CC998746A79D4",
+          "address": "rMNxxaGfdN1m7gCd3fD6Epc1bLk1U9fuoh",
+          "publicKey": "02E601AE7F8B049EE48B478C791C3F7022640482E342552B737617F0428CC6938E"
+        }
+      ]
+    },
+    {
+      "name": "second secp256k1 family seed",
+      "kind": "seed",
+      "secret": "snN37yF6LUFLuCwUcyUQaFmHiVPmN",
+      "account": "rB4PsXsTXAjo6CkbjSdiMZatP2oZz5nFTZ",
+      "rootHex": "B5B5B5B5B5B5B5B5B5B5B5B5B5B5B5B5",
+      "keys": [
+        {
+          "index": 1,
+          "entropyHex": "FDDBDDEBD3AA2D2B8531B8F96DD71DFB",
+          "address": "rNxnbHQsapk1o7CXWReU7DXTaeqncAF4f9",
+          "publicKey": "03EDF5FCB2092B08332BE078CAC880030C93F8C087959BD98FB377C4B2BB36C4E5"
+        },
+        {
+          "index": 2,
+          "entropyHex": "61772F6EE0F419C7A81A51B9282FF21A",
+          "address": "rBW7dK1RSq38QD92vNNsFuepfNxsnPv3fu",
+          "publicKey": "02F132C50FE8884B7C118582EA1FFF67D892977258EAEAC9CC3EAFFB05EDD8C0B1"
+        },
+        {
+          "index": 3,
+          "entropyHex": "DF282AAB1954E9B84B91E7DA1238630D",
+          "address": "r45tgiVrdEzBMwGxCy738ozQLBHRbRUcFP",
+          "publicKey": "023490A3FB075A5DE1B718A186FD4277E69BB0B1D827E7FB35AED92694700DF5F1"
+        },
+        {
+          "index": 1000,
+          "entropyHex": "8DF169EADBAE28EEA1ED6E07BD6B10B1",
+          "address": "rwkpkJNj4vipUaHGkCptE94Rr6TYaneK46",
+          "publicKey": "022760512090640071AC1334C7A2A85289393BCAF8D522FA15908B25B3B77BF925"
+        },
+        {
+          "index": 49999,
+          "entropyHex": "760F26049104B6A2A669D326A3832B90",
+          "address": "rPdvV4PGW33QmeT7hCKcdcnmYAvY33kzDg",
+          "publicKey": "031D01C0EFD5570ECF7F96FA61DB99DE9789945361F6323AF1BD453BE9FAA671BB"
+        }
+      ]
+    },
+    {
+      "name": "12-word phrase (BIP-39's published test phrase)",
+      "kind": "phrase",
+      "secret": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "path": "m/44'/144'/0'/0/0",
+      "account": "rHsMGQEkVNJmpGWs8XUBoTBiAAbwxZN5v3",
+      "rootHex": "5EB00BBDDCF069084889A8AB9155568165F5C453CCB85E70811AAED6F6DA5FC19A5AC40B389CD370D086206DEC8AA6C43DAEA6690F20AD3D8D48B2D2CE9E38E4",
+      "keys": [
+        {
+          "index": 1,
+          "entropyHex": "9B213C2C40B2A31A9ED557B1AD9E9852",
+          "address": "rKotCbYgoqY6fSZNqcUt7MGhsPAhin2pRf",
+          "publicKey": "02BE49E18966C76EF3EE3BA02F72310B005B094311889B424CDF9D394DCFFAB600"
+        },
+        {
+          "index": 2,
+          "entropyHex": "59200ECFF2B1302052167B2BB9D42C13",
+          "address": "rGEfqLsMm1Pg6mfyZB4cjywGQFa6piRSXh",
+          "publicKey": "0369B1F0633AACC761F83963DA1D38920DD99F746AF59829EBE27D1F0350C05ED0"
+        },
+        {
+          "index": 3,
+          "entropyHex": "482EC1F36547A100D57EF55577850DA2",
+          "address": "rMGyEG5UoTNbZiqQVT8rQaLihcfNF2Eqvp",
+          "publicKey": "03F7CE28647B2CD351E4CD8C11DA62B80BCD4961E490EA15C9701A41D15C3C57EE"
+        },
+        {
+          "index": 1000,
+          "entropyHex": "490098FF6B9EA7D59555527B6FC4ED2B",
+          "address": "raNECZg6kaE5P8jKWAao9dKLW46fu7ESiP",
+          "publicKey": "02835D35618730D33C104F8959F0C8E1C157BD29D060DA9D8073C3AE235E4C5AD4"
+        },
+        {
+          "index": 49999,
+          "entropyHex": "2F8F37F915CDF62DB169DAC4199ABFC4",
+          "address": "rNk3BAYPYBDH2cEtuRTwUqJ4SkRV9p6LNp",
+          "publicKey": "03876F343F38C4795DED42A85C939117D5C591576B33CF2A68D5852322B8EAABAB"
+        }
+      ]
+    },
+    {
+      "name": "24-word phrase",
+      "kind": "phrase",
+      "secret": "rifle soccer hover inflict oppose system tragic damp rifle soccer hover inflict oppose system tragic damp rifle soccer hover inflict oppose system tragic carpet",
+      "path": "m/44'/144'/0'/0/0",
+      "account": "rnpPEiKcFfs54KJ9VpfS9VwUyHPmo5Ux1V",
+      "rootHex": "A1AB2E6B5710C627453E101AC2C2A19D9C7C319EB1706EE4A8888A22E448AF84148ADB26041FDD7EE78DA15AE72CAC4F0591ECE94329A36209EA6D567A68D409",
+      "keys": [
+        {
+          "index": 1,
+          "entropyHex": "F5F0042047FCE3364A43CB52EF22CCCC",
+          "address": "rExMMEspXZUvBsXv8zjJMo7vRGUGsc7tPm",
+          "publicKey": "038181C4C4926926197B0189C5EFDB8D99BEF4B81C7D1FB8315FB35F4CBA75988A"
+        },
+        {
+          "index": 2,
+          "entropyHex": "21CF0357723F73F556AAA47010A26764",
+          "address": "r31d9RBhZRHjfSJvVTW1qpL5m1vD9mvs51",
+          "publicKey": "02F73880DFF3196D2A92D0E34CE6BD8D87FC2BC420BC32FA64E64C7096D4CB78CC"
+        },
+        {
+          "index": 3,
+          "entropyHex": "8E034996187741C46E6662FF51260367",
+          "address": "rP2LunHXBDnxW9mmqXU578z2pLFFYTxu7c",
+          "publicKey": "03050BCB6294DC844CE0E98362EA7BA67C7B00E6549CE140628DC08B982D7BB39A"
+        },
+        {
+          "index": 1000,
+          "entropyHex": "56502AA0F3EB7DD759EB63A8750A99B5",
+          "address": "rLHHqxfj3VZ7zuhAQSYKhsvKwtzbYeAnp9",
+          "publicKey": "0259247E642B56282C64E2C61A2CE76CAA88BE85DC0F8EE0C551243279F5F6F7C0"
+        },
+        {
+          "index": 49999,
+          "entropyHex": "8C3088C44380BFA31E75AF1E35F11704",
+          "address": "raemakAe16qr8Zkw1YMYqoVixnDVdHP5K4",
+          "publicKey": "0240B89FBF29E303E5BEADBC102DE05F28E398FC5B594BF87B469D16371AC90BAB"
+        }
+      ]
+    }
+  ]
+}

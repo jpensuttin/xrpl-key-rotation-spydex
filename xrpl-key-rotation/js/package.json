@@ -1,0 +1,40 @@
+{
+  "name": "xrpl-key-rotation",
+  "version": "1.0.0",
+  "description": "Retire an XRP Ledger wallet's signing key right after it signs, with keys derived from the wallet's own seed or recovery phrase.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "vectors": "node scripts/make-vectors.js",
+    "devnet": "node examples/devnet.js"
+  },
+  "keywords": [
+    "xrpl",
+    "xrp-ledger",
+    "regular-key",
+    "key-rotation",
+    "post-quantum",
+    "wallet"
+  ],
+  "dependencies": {
+    "@noble/hashes": "1.8.0",
+    "@scure/bip32": "1.7.0",
+    "@scure/bip39": "1.6.0",
+    "ripple-address-codec": "5.0.0",
+    "ripple-keypairs": "2.0.0"
+  },
+  "devDependencies": {
+    "xrpl": "4.4.3"
+  }
+}
